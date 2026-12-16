@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кліматична премія «Кернел» — ESG-трансформація українського бізнесу</title>
+  <meta name="description" content="Верифікаційний розбір № 1 авторського медіапроєкту «ESG-трансформація українського бізнесу» на основі публікації Forbes Ukraine від 02.09.2026 (Додаток Б, № 56).">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface: #F4F5F7;
+      --surface-hover: #EBEEF2;
+      --ink: #0D1117;
+      --ink-secondary: #374151;
+      --ink-muted: #5C6573;
+      --rule: #DCE1E8;
+      --rule-strong: #0D1117;
+      --accent: #0B5CAD;
+      --accent-soft: #EBF3FC;
+      --ok: #0E6B47;
+      --ok-soft: #E8F5EE;
+      --partial: #9A5500;
+      --partial-soft: #FEF4E6;
+      --gap: #B42318;
+      --gap-soft: #FDECEB;
+      --band: #0E1726;
+      --band-surface: #162236;
+      --band-rule: rgba(255, 255, 255, 0.14);
+      --band-ink: #F3F6FA;
+      --band-muted: #9BA8BC;
+      --band-accent: #5FA8FF;
+      --font-serif: 'Literata', Georgia, serif;
+      --font-sans: 'Golos Text', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+      --wrap: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x: clip;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      overflow-x: clip;
+    }
+    .hero-grid > *, .sec-header > *, .ledger > *, .stage-detail > *, .reg-panel > *, .feedback-grid > *, .corpus-bars > *, .field-row > * {
+      min-width: 0;
+    }
+    ::selection {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      transition: color 140ms ease;
+    }
+    a:hover { color: #073D75; }
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    /* Scroll reading progress bar */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2.5px;
+      background: transparent;
+      z-index: 100;
+      pointer-events: none;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 100%;
+      background: var(--accent);
+      transform-origin: left center;
+      transform: scaleX(0);
+      will-change: transform;
+    }
+
+    /* Minimal sticky publication masthead */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--rule);
+    }
+    .masthead-inner {
+      max-width: var(--wrap);
+      margin: 0 auto;
+      padding: 0 28px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .brand-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+    }
+    .brand-issue {
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      position: relative;
+      padding: 4px 0;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: var(--ink);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 220ms var(--ease-out);
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--ink);
+    }
+    .nav-links a:hover::after, .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+
+    .wrap {
+      max-width: var(--wrap);
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Screen 1: Editorial Hero */
+    .hero {
+      padding: 56px 0 64px;
+      border-bottom: 1px solid var(--rule-strong);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.38fr) minmax(300px, 0.82fr);
+      gap: 56px;
+      align-items: start;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 18px;
+      font-weight: 500;
+    }
+    .hero-meta span strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.15rem, 4.1vw, 3.35rem);
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      font-weight: 700;
+      margin: 0 0 22px;
+      text-wrap: balance;
+      color: var(--ink);
+    }
+    .hero-deck {
+      font-size: 18.5px;
+      line-height: 1.58;
+      color: var(--ink-secondary);
+      max-width: 62ch;
+      margin: 0 0 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 3px;
+      border: 1px solid var(--ink);
+      cursor: pointer;
+      transition: background 150ms ease, transform 120ms var(--ease-snap);
+    }
+    .btn-primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-primary:active { transform: scale(0.985); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 600;
+      padding: 12px 18px;
+      border-radius: 3px;
+      border: 1px solid var(--rule);
+      cursor: pointer;
+      transition: border-color 150ms ease, background 150ms ease, transform 120ms var(--ease-snap);
+    }
+    .btn-secondary:hover {
+      border-color: var(--ink);
+      background: var(--surface);
+      color: var(--ink);
+    }
+    .btn-secondary:active { transform: scale(0.985); }
+
+    .transparency-line {
+      border-top: 1px solid var(--rule);
+      padding-top: 16px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--ink-muted);
+      max-width: 64ch;
+    }
+    .transparency-line strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Hero right column: Verification Verdict Dial */
+    .verdict-panel {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 28px;
+    }
+    .verdict-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 20px;
+    }
+    .verdict-head h2 {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0;
+      color: var(--ink);
+    }
+    .mono-id {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .verdict-visual {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-bottom: 22px;
+    }
+    .dial-svg {
+      width: 112px;
+      height: 112px;
+      flex-shrink: 0;
+    }
+    .dial-arc {
+      fill: none;
+      stroke-width: 8;
+      stroke-linecap: butt;
+    }
+    @keyframes sweepArc {
+      from { stroke-dasharray: 0 314.16; }
+    }
+    #arcGap { animation: sweepArc 750ms var(--ease-out) 120ms both; }
+    #arcPart { animation: sweepArc 750ms var(--ease-out) 240ms both; }
+    #arcOk { animation: sweepArc 750ms var(--ease-out) 340ms both; }
+    .verdict-counts {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .v-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 14px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 6px;
+    }
+    .v-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .v-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+    .dot-gap { background: var(--gap); }
+    .dot-partial { background: var(--partial); }
+    .dot-ok { background: var(--ok); }
+    .v-num {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      font-size: 15px;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+    .verdict-note {
+      font-size: 13.5px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
+      margin: 0 0 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+    }
+    .verdict-strip-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+    .verdict-strip {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 5px;
+    }
+    .v-tile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 2px;
+      text-decoration: none;
+      border: 1px solid var(--rule);
+      background: #FFFFFF;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      transition: transform 140ms var(--ease-snap), border-color 140ms ease;
+    }
+    .v-tile:hover { transform: translateY(-2px); border-color: var(--ink); }
+    .v-tile .vt-mark { font-size: 14px; line-height: 1; margin-top: 3px; }
+    .v-tile.is-gap { color: var(--gap); border-top: 3px solid var(--gap); }
+    .v-tile.is-partial { color: var(--partial); border-top: 3px solid var(--partial); }
+    .v-tile.is-ok { color: var(--ok); border-top: 3px solid var(--ok); }
+
+    /* Choreographed hero entrance (safe visible default via class) */
+    .js-animate .hero-enter {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    .hero-enter {
+      transition: opacity 560ms var(--ease-out), transform 560ms var(--ease-out);
+    }
+    .hero-enter.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Section base */
+    section.editorial-sec {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .sec-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: 40px;
+      align-items: end;
+      margin-bottom: 40px;
+    }
+    .sec-header h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 2.7vw, 2.25rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      margin: 0;
+      text-wrap: balance;
+    }
+    .sec-header p {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--ink-secondary);
+      max-width: 58ch;
+    }
+
+    /* Section 2: Forensic Fact vs Gap Ledger */
+    .ledger {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--rule);
+    }
+    .ledger-col {
+      padding: 28px 0;
+    }
+    .ledger-col:first-child {
+      padding-right: 40px;
+      border-right: 1px solid var(--rule);
+    }
+    .ledger-col:last-child {
+      padding-left: 40px;
+    }
+    .ledger-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 16px;
+      font-weight: 700;
+      margin: 0 0 20px;
+    }
+    .ledger-title.is-ok { color: var(--ok); }
+    .ledger-title.is-gap { color: var(--gap); }
+    .ledger-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .ledger-list li {
+      padding: 13px 0;
+      border-top: 1px solid var(--rule);
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+    }
+    .ledger-list li strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Section 3: DARK INTERACTIVE BAND — Signature Motion Focal Point */
+    .dark-band {
+      background: var(--band);
+      color: var(--band-ink);
+      padding: 80px 0;
+    }
+    .dark-band .sec-header h2 { color: #FFFFFF; }
+    .dark-band .sec-header p { color: var(--band-muted); }
+
+    /* Interactive Supply-Chain SVG + Step Bar */
+    .pipeline-shell {
+      border-top: 1px solid var(--band-rule);
+      border-bottom: 1px solid var(--band-rule);
+      padding: 36px 0 40px;
+    }
+    .pipeline-rail {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .pipeline-conduit {
+      position: absolute;
+      top: 22px;
+      left: 8%;
+      right: 8%;
+      height: 2px;
+      background: var(--band-rule);
+      z-index: 0;
+      overflow: hidden;
+    }
+    .pipeline-pulse {
+      height: 100%;
+      width: 34%;
+      background: linear-gradient(90deg, transparent, var(--band-accent), transparent);
+      animation: flowPulse 3.2s linear infinite;
+    }
+    @keyframes flowPulse {
+      0% { transform: translateX(-110%); }
+      100% { transform: translateX(320%); }
+    }
+    .stage-btn {
+      position: relative;
+      z-index: 1;
+      background: var(--band-surface);
+      border: 1px solid var(--band-rule);
+      color: var(--band-ink);
+      text-align: left;
+      padding: 18px 18px 20px;
+      cursor: pointer;
+      transition: border-color 220ms var(--ease-out), background 220ms var(--ease-out), transform 140ms var(--ease-snap);
+    }
+    .stage-btn:hover {
+      border-color: rgba(95, 168, 255, 0.55);
+      background: #1C2B45;
+    }
+    .stage-btn:active { transform: scale(0.99); }
+    .stage-btn[aria-selected="true"] {
+      border-color: var(--band-accent);
+      background: #1B2E4B;
+      box-shadow: 0 0 0 1px var(--band-accent);
+    }
+    .stage-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .stage-scope {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--band-accent);
+    }
+    .stage-index {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--band-muted);
+    }
+    .stage-name {
+      font-size: 15.5px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    /* Stage Detail Panel with smooth animated transition */
+    .stage-detail {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 36px;
+      background: var(--band-surface);
+      border: 1px solid var(--band-rule);
+      padding: 32px;
+      transition: opacity 240ms var(--ease-out), transform 240ms var(--ease-out);
+    }
+    .stage-detail.is-switching {
+      opacity: 0.25;
+      transform: translateY(6px);
+    }
+    .stage-detail h3 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      line-height: 1.25;
+      margin: 0 0 12px;
+      color: #FFFFFF;
+    }
+    .stage-detail p {
+      margin: 0 0 16px;
+      color: #D2DCE8;
+      font-size: 15px;
+    }
+    .stage-q {
+      border-top: 1px solid var(--band-rule);
+      padding-top: 16px;
+      font-size: 14.5px;
+      color: var(--band-accent);
+    }
+    .stage-q strong {
+      color: #FFFFFF;
+      display: block;
+      margin-bottom: 4px;
+      font-size: 13.5px;
+    }
+    .stage-metrics {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 16px;
+      border-left: 1px solid var(--band-rule);
+      padding-left: 32px;
+    }
+    .metric-line {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .metric-k {
+      font-size: 12.5px;
+      color: var(--band-muted);
+    }
+    .metric-v {
+      font-family: var(--font-mono);
+      font-size: 15px;
+      color: #FFFFFF;
+      font-weight: 500;
+    }
+    .metric-v.is-missing { color: #FF8B82; }
+
+    /* EU Regulatory Reality Switcher inside Dark Band */
+    .reg-block {
+      margin-top: 40px;
+    }
+    .reg-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .reg-head h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      margin: 0;
+      color: #FFFFFF;
+    }
+    .reg-tabs {
+      position: relative;
+      display: inline-flex;
+      flex-wrap: wrap;
+      max-width: 100%;
+      border: 1px solid var(--band-rule);
+      background: var(--band-surface);
+    }
+    .reg-tab {
+      position: relative;
+      z-index: 1;
+      background: transparent;
+      border: none;
+      color: var(--band-muted);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 16px;
+      cursor: pointer;
+      transition: color 180ms ease;
+    }
+    .reg-tab[aria-selected="true"] { color: #0E1726; }
+    .reg-indicator {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      background: #FFFFFF;
+      transition: transform 260ms var(--ease-out), width 260ms var(--ease-out);
+      z-index: 0;
+    }
+    .reg-panel {
+      background: var(--band-surface);
+      border: 1px solid var(--band-rule);
+      padding: 24px 28px;
+      display: grid;
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+      transition: opacity 200ms var(--ease-out);
+    }
+    .reg-panel.is-switching { opacity: 0.35; }
+    .reg-verdict {
+      font-family: var(--font-mono);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--band-accent);
+      line-height: 1.45;
+    }
+    .reg-copy {
+      margin: 0;
+      font-size: 15px;
+      color: #D2DCE8;
+      line-height: 1.6;
+    }
+
+    /* Section 4: Interactive 7-Criterion Evidence Matrix */
+    .filter-bar {
+      position: relative;
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 4px;
+      margin-bottom: 24px;
+    }
+    .filter-btn {
+      position: relative;
+      z-index: 1;
+      background: transparent;
+      border: none;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      padding: 8px 14px;
+      cursor: pointer;
+      transition: color 180ms ease;
+    }
+    .filter-btn[aria-pressed="true"] { color: #FFFFFF; }
+    .filter-slider {
+      position: absolute;
+      top: 4px;
+      bottom: 4px;
+      left: 0;
+      background: var(--ink);
+      border-radius: 2px;
+      transition: transform 260ms var(--ease-out), width 260ms var(--ease-out);
+      z-index: 0;
+    }
+
+    .evidence-list {
+      border-top: 2px solid var(--ink);
+    }
+    .ev-item {
+      border-bottom: 1px solid var(--rule);
+      transition: opacity 220ms var(--ease-out);
+    }
+    .ev-item.is-hidden { display: none; }
+    .ev-trigger {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 18px 4px;
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1.1fr) minmax(0, 1.3fr) 178px 28px;
+      gap: 16px;
+      align-items: center;
+      text-align: left;
+      cursor: pointer;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      transition: background 150ms ease;
+    }
+    .ev-trigger:hover { background: var(--surface); }
+    .ev-num {
+      font-family: var(--font-mono);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .ev-crit {
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .ev-short {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+    .ev-status {
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      justify-self: end;
+      white-space: nowrap;
+    }
+    .ev-status.st-gap { color: var(--gap); }
+    .ev-status.st-partial { color: var(--partial); }
+    .ev-status.st-ok { color: var(--ok); }
+    .ev-chev {
+      justify-self: center;
+      transition: transform 240ms var(--ease-out);
+      color: var(--ink-muted);
+    }
+    .ev-item[data-open="true"] .ev-chev {
+      transform: rotate(180deg);
+      color: var(--ink);
+    }
+    .ev-body-wrap {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 280ms var(--ease-out);
+    }
+    .ev-item[data-open="true"] .ev-body-wrap {
+      grid-template-rows: 1fr;
+    }
+    .ev-body-inner {
+      overflow: hidden;
+    }
+    .ev-body {
+      padding: 0 20px 22px 60px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+    .ev-body h4 {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0 0 6px;
+    }
+    .ev-body p { margin: 0; line-height: 1.55; }
+
+    /* Section 5: Editorial Inquiry Protocol */
+    .inquiry-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--rule);
+      gap: 28px;
+      margin-bottom: 24px;
+    }
+    .inq-tab {
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 12px 0;
+      margin-bottom: -1px;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: color 160ms ease, border-color 180ms ease;
+    }
+    .inq-tab:hover { color: var(--ink); }
+    .inq-tab[aria-selected="true"] {
+      color: var(--ink);
+      border-bottom-color: var(--ink);
+    }
+    .letter-box {
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      padding: 32px;
+    }
+    .letter-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 18px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .letter-to {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .letter-status {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+    .letter-text {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      line-height: 1.72;
+      color: var(--ink);
+      margin: 0 0 24px;
+      max-width: 72ch;
+      white-space: pre-line;
+    }
+    .letter-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+    }
+    .copy-feedback {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ok);
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 200ms ease, transform 200ms var(--ease-out);
+    }
+    .copy-feedback.is-shown {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Section 6: Empirical Corpus Bars + 10-Case Approbation Table */
+    .corpus-bars {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px 48px;
+      margin-bottom: 52px;
+      padding: 28px 0;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--rule);
+    }
+    .bar-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+      gap: 12px;
+    }
+    .bar-label {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .bar-val {
+      font-family: var(--font-mono);
+      font-size: 16px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+    .bar-track {
+      height: 10px;
+      background: var(--surface);
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+    .bar-fill {
+      height: 100%;
+      transform-origin: left;
+      transform: scaleX(0);
+      transition: transform 720ms var(--ease-out);
+    }
+    .corpus-bars.in-view .bar-fill {
+      transform: scaleX(1);
+    }
+    .bar-sub {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    /* 10-Case Table */
+    .outlet-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .outlet-btn {
+      background: transparent;
+      border: 1px solid var(--rule);
+      color: var(--ink-secondary);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 7px 14px;
+      cursor: pointer;
+      transition: border-color 150ms ease, background 150ms ease, color 150ms ease;
+    }
+    .outlet-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .outlet-btn[aria-pressed="true"] {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FFFFFF;
+    }
+    .table-scroll {
+      overflow-x: auto;
+      border-top: 2px solid var(--ink);
+    }
+    table.cases-tbl {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 780px;
+    }
+    .cases-tbl th {
+      text-align: left;
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--ink);
+      font-weight: 600;
+      color: var(--ink);
+      font-size: 13px;
+    }
+    .cases-tbl th.num-c, .cases-tbl td.num-c {
+      text-align: center;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+    .cases-tbl td {
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--rule);
+      color: var(--ink-secondary);
+    }
+    .cases-tbl tbody tr {
+      transition: background 140ms ease;
+    }
+    .cases-tbl tbody tr:hover { background: var(--surface); }
+    .cases-tbl tbody tr.is-pilot { background: var(--accent-soft); }
+    .cases-tbl tbody tr.is-hidden { display: none; }
+    .mark-ok { color: var(--ok); font-weight: 700; }
+    .mark-part { color: var(--partial); font-weight: 700; }
+    .mark-gap { color: var(--gap); font-weight: 700; }
+
+    /* Section 7: Feedback Form */
+    .feedback-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: 48px;
+      align-items: start;
+    }
+    .feedback-form {
+      display: grid;
+      gap: 16px;
+    }
+    .field-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .field label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      color: var(--ink);
+      background: #FFFFFF;
+      border: 1px solid var(--rule);
+      padding: 11px 13px;
+      border-radius: 2px;
+      transition: border-color 150ms ease;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--accent);
+      outline: none;
+    }
+    .form-notice {
+      font-size: 14px;
+      padding: 12px 16px;
+      background: var(--ok-soft);
+      color: var(--ok);
+      border: 1px solid rgba(14, 107, 71, 0.25);
+      display: none;
+    }
+    .form-notice.is-shown { display: block; }
+
+    /* Colophon Footer */
+    footer.colophon {
+      padding: 36px 0 48px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    .colophon-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid, .sec-header, .ledger, .stage-detail, .reg-panel, .feedback-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .ledger-col:first-child { padding-right: 0; border-right: none; border-bottom: 1px solid var(--rule); }
+      .ledger-col:last-child { padding-left: 0; }
+      .pipeline-rail { grid-template-columns: 1fr 1fr; }
+      .pipeline-conduit { display: none; }
+      .stage-metrics { border-left: none; border-top: 1px solid var(--band-rule); padding-left: 0; padding-top: 20px; }
+      .ev-trigger { grid-template-columns: 34px minmax(0, 1fr) auto 24px; }
+      .ev-short { display: none; }
+      .ev-body { grid-template-columns: 1fr; padding-left: 38px; }
+      .corpus-bars { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 600px) {
+      .wrap, .masthead-inner { padding-left: 16px; padding-right: 16px; }
+      .hero { padding: 28px 0 40px; }
+      h1 { font-size: 1.85rem; }
+      .hero-deck { font-size: 16px; }
+      .verdict-panel, .stage-detail, .reg-panel, .letter-box { padding: 20px 18px; }
+      .pipeline-rail, .field-row { grid-template-columns: 1fr; }
+      .verdict-visual { flex-direction: column; align-items: flex-start; }
+      .reg-indicator, .filter-slider { display: none; }
+      .reg-tabs, .filter-bar { display: flex; flex-wrap: wrap; width: 100%; }
+      .reg-tab { flex: 1 1 auto; text-align: center; padding: 9px 10px; font-size: 12.5px; }
+      .reg-tab[aria-selected="true"] { background: #FFFFFF; color: #0E1726; }
+      .filter-btn { flex: 1 1 auto; text-align: center; padding: 8px 10px; font-size: 12.5px; }
+      .filter-btn[aria-pressed="true"] { background: var(--ink); color: #FFFFFF; }
+      .ev-trigger { grid-template-columns: 28px minmax(0, 1fr) 20px; gap: 10px; }
+      .ev-status { grid-column: 2; justify-self: start; }
+      .ev-body { padding: 0 8px 18px 34px; }
+      .brand-issue { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .js-animate .hero-enter { opacity: 1; transform: none; }
+      .bar-fill { transform: scaleX(1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="readProgress"></div></div>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="#top">
+        <span class="brand-title">ESG-трансформація</span>
+        <span class="brand-issue">Пілотний випуск № 1</span>
+      </a>
+      <nav class="nav-links" aria-label="Навігація випуску">
+        <a href="#ledger">Факти і прогалини</a>
+        <a href="#scope">Ланцюг Scope 1–3</a>
+        <a href="#matrix">Картка доказів</a>
+        <a href="#inquiries">Запити</a>
+        <a href="#corpus">Вибірка n = 72</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- SCREEN 1: EDITORIAL HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="hero-meta hero-enter">
+            <span>Рубрика <strong>«Факт проти релізу»</strong></span>
+            <span>Першоджерело: <a href="https://forbes.ua/news/kernel-vpershe-u-sviti-prodav-nizkovugletsevu-sonyashnikovu-oliyu-z-klimatichnoyu-premieyu-02092026-41664" target="_blank" rel="noopener">Forbes Ukraine, 02.09.2026</a></span>
+            <span>Реєстр: <strong>Додаток Б, № 56</strong></span>
+          </div>
+
+          <h1 class="hero-enter">Кліматична премія «Кернел»: що підтверджено в новині, а що потребує незалежних доказів</h1>
+
+          <p class="hero-deck hero-enter">
+            Ділова новина про перший продаж української низьковуглецевої соняшникової олії містить орієнтир ціни за тонну CO₂-еквіваленту, але спирається лише на пресреліз виробника та коментар його керівниці. Нижче — верифікаційний розбір за сімома критеріями без домислів і передчасних звинувачень у грінвошингу.
+          </p>
+
+          <div class="hero-actions hero-enter">
+            <a class="btn-primary" href="#matrix">Перейти до картки доказів</a>
+            <a class="btn-secondary" href="#scope">Дослідити ланцюг Scope 1–3</a>
+          </div>
+
+          <p class="transparency-line hero-enter">
+            <strong>Стандарт прозорості:</strong> некомерційний пілотний випуск авторського медіапроєкту (О. Борисенко, ДПУ, спеціальність С7 «Журналістика»). Усі три редакційні запити мають статус <em>запланованих</em>; жодної відповіді компанії, покупця чи аудитора не вигадано. Брак публічних документів фіксується як відкрите запитання, а не доведений грінвошинг.
+          </p>
+        </div>
+
+        <aside class="verdict-panel hero-enter" aria-label="Зведений профіль перевірки кейсу № 56">
+          <div class="verdict-head">
+            <h2>Профіль верифікації кейсу</h2>
+            <span class="mono-id">Табл. 2.6 / № 56</span>
+          </div>
+          <div class="verdict-visual">
+            <svg class="dial-svg" viewBox="0 0 120 120" role="img" aria-label="4 з 7 критеріїв потребують документа, 2 заявлено частково, 1 дотримано">
+              <!-- Circumference for r=50 is ~314.16 -->
+              <circle cx="60" cy="60" r="50" fill="none" stroke="#DCE1E8" stroke-width="8"/>
+              <!-- Gap: 4/7 = 179.52 -->
+              <circle class="dial-arc" id="arcGap" cx="60" cy="60" r="50" stroke="#B42318" stroke-width="8"
+                stroke-dasharray="179.52 314.16" stroke-dashoffset="0" transform="rotate(-90 60 60)"/>
+              <!-- Partial: 2/7 = 89.76 -->
+              <circle class="dial-arc" id="arcPart" cx="60" cy="60" r="50" stroke="#9A5500" stroke-width="8"
+                stroke-dasharray="89.76 314.16" stroke-dashoffset="-179.52" transform="rotate(-90 60 60)"/>
+              <!-- Ok: 1/7 = 44.88 -->
+              <circle class="dial-arc" id="arcOk" cx="60" cy="60" r="50" stroke="#0E6B47" stroke-width="8"
+                stroke-dasharray="44.88 314.16" stroke-dashoffset="-269.28" transform="rotate(-90 60 60)"/>
+              <text x="60" y="57" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="21" font-weight="600" fill="#0D1117">4 / 7</text>
+              <text x="60" y="73" text-anchor="middle" font-family="Golos Text, sans-serif" font-size="9.5" fill="#5C6573">без документа</text>
+            </svg>
+            <div class="verdict-counts">
+              <div class="v-row">
+                <span class="v-label"><span class="dot dot-gap"></span>Потребує документа</span>
+                <span class="v-num">4</span>
+              </div>
+              <div class="v-row">
+                <span class="v-label"><span class="dot dot-partial"></span>Заявлено частково</span>
+                <span class="v-num">2</span>
+              </div>
+              <div class="v-row">
+                <span class="v-label"><span class="dot dot-ok"></span>Дотримано в медіа</span>
+                <span class="v-num">1</span>
+              </div>
+            </div>
+          </div>
+          <p class="verdict-note">
+            Новина коректно маркована як редакційна (критерій 7), але не містить жодного незалежного джерела, базового сценарію викидів, звіту верифікатора чи суми угоди.
+          </p>
+          <div class="verdict-strip-label">Швидкий перехід за сімома критеріями:</div>
+          <div class="verdict-strip">
+            <a class="v-tile is-gap" href="#matrix" title="01 Незалежність джерел">01<span class="vt-mark">–</span></a>
+            <a class="v-tile is-gap" href="#matrix" title="02 Базовий сценарій">02<span class="vt-mark">–</span></a>
+            <a class="v-tile is-partial" href="#matrix" title="03 Межі Scope 1–3">03<span class="vt-mark">±</span></a>
+            <a class="v-tile is-partial" href="#matrix" title="04 Прогноз і факт">04<span class="vt-mark">±</span></a>
+            <a class="v-tile is-gap" href="#matrix" title="05 Зовнішня перевірка">05<span class="vt-mark">–</span></a>
+            <a class="v-tile is-gap" href="#matrix" title="06 Вибірковість і суттєвість">06<span class="vt-mark">–</span></a>
+            <a class="v-tile is-ok" href="#matrix" title="07 Маркування">07<span class="vt-mark">+</span></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 2: FACT VS GAP LEDGER -->
+    <section class="editorial-sec" id="ledger">
+      <div class="wrap">
+        <div class="sec-header">
+          <h2>Анатомія первинної новини: факт проти невідомого</h2>
+          <p>
+            Перший крок редакційної верифікації розводить заголовочну обіцянку («вперше у світі») та реальний обсяг відомостей, які читач отримує з публікації «Forbes Ukraine» (автор Ю. Тарасовський).
+          </p>
+        </div>
+
+        <div class="ledger">
+          <div class="ledger-col">
+            <h3 class="ledger-title is-ok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Встановлено за текстом публікації
+            </h3>
+            <ul class="ledger-list">
+              <li><strong>Факт заяви компанії:</strong> виробник публічно повідомив про продаж партії соняшникової олії зі зниженим вуглецевим слідом та кліматичною премією.</li>
+              <li><strong>Внутрішня атрибуція:</strong> позицію компанії підкріплено прямою мовою керівниці напряму сталого розвитку М. Трофімової.</li>
+              <li><strong>Опис технологічного ланцюга:</strong> зазначено відстеження сировини від вирощування соняшнику через елеватор до заводу та використання відновлюваної енергії.</li>
+              <li><strong>Ціновий орієнтир:</strong> наведено ринковий орієнтир ціни за тонну CO₂-еквіваленту й протиставлено реальне скорочення викидів купівлі вуглецевих сертифікатів.</li>
+            </ul>
+          </div>
+
+          <div class="ledger-col">
+            <h3 class="ledger-title is-gap">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              Залишається нерозкритим (предмет перевірки)
+            </h3>
+            <ul class="ledger-list">
+              <li><strong>Покупець і юрисдикція:</strong> контрагента не названо, його коментар або підтвердження сплати премії відсутні.</li>
+              <li><strong>Фактична економіка угоди:</strong> реальну суму кліматичної доплати та фізичний обсяг проданої партії не розкрито.</li>
+              <li><strong>Базовий сценарій:</strong> немає зіставних цифр у т CO₂-екв. на тонну олії «до» і «після» за межами Scope 1–3.</li>
+              <li><strong>Зовнішній верифікатор:</strong> не вказано аудитора, дату перевірки та зв’язок угоди зі згаданим наприкінці проєктом вуглецевих кредитів.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: DARK INTERACTIVE BAND — FOCAL MOTION MOMENT -->
+    <section class="dark-band" id="scope">
+      <div class="wrap">
+        <div class="sec-header">
+          <h2>Інтерактивна карта викидів Scope 1–3 та межі регуляції ЄС</h2>
+          <p>
+            Натисніть будь-яку ланку виробничого ланцюга соняшникової олії, щоб побачити категорію обліку за GHG Protocol, відкриту прогалину новини та точне запитання редакції.
+          </p>
+        </div>
+
+        <div class="pipeline-shell">
+          <div class="pipeline-rail" role="tablist" aria-label="Ланки вуглецевого сліду за GHG Protocol">
+            <div class="pipeline-conduit" aria-hidden="true"><div class="pipeline-pulse"></div></div>
+            <button class="stage-btn" role="tab" aria-selected="true" data-stage="0">
+              <div class="stage-top"><span class="stage-scope">Scope 3 · Upstream</span><span class="stage-index">01</span></div>
+              <div class="stage-name">Вирощування соняшнику</div>
+            </button>
+            <button class="stage-btn" role="tab" aria-selected="false" data-stage="1">
+              <div class="stage-top"><span class="stage-scope">Scope 1 / 3</span><span class="stage-index">02</span></div>
+              <div class="stage-name">Логістика та елеватор</div>
+            </button>
+            <button class="stage-btn" role="tab" aria-selected="false" data-stage="2">
+              <div class="stage-top"><span class="stage-scope">Scope 1 + 2</span><span class="stage-index">03</span></div>
+              <div class="stage-name">Олійноекстракційний завод</div>
+            </button>
+            <button class="stage-btn" role="tab" aria-selected="false" data-stage="3">
+              <div class="stage-top"><span class="stage-scope">Scope 3 · Покупець</span><span class="stage-index">04</span></div>
+              <div class="stage-name">Експорт і звітність покупця</div>
+            </button>
+          </div>
+
+          <div class="stage-detail" id="stageDetail" role="tabpanel" aria-live="polite">
+            <div>
+              <h3 id="sdTitle">Вирощування соняшнику: добрива, паливо та ґрунтовий вуглець</h3>
+              <p id="sdDesc">В аграрному секторі найбільша частка вуглецевого сліду формується ще до потрапляння насіння на завод — через азотні добрива, обробіток ґрунту й дизельне паливо. Новина згадує відстеження від поля, але не уточнює, чи охоплено розрахунком лише власні землі чи також зовнішніх фермерів.</p>
+              <div class="stage-q">
+                <strong>Контрольне запитання редакції:</strong>
+                <span id="sdQuestion">Який базовий рік і питомий показник (т CO₂-екв. / т насіння) взято за точку відліку та яка частка сировини в цій партії мала первинні вимірювання, а не середні коефіцієнти?</span>
+              </div>
+            </div>
+            <div class="stage-metrics">
+              <div class="metric-line">
+                <span class="metric-k">Категорія за GHG Protocol [47, с. 27–31]</span>
+                <span class="metric-v" id="sdScope">Scope 3 (придбана сировина) / Scope 1 (власний зембанк)</span>
+              </div>
+              <div class="metric-line">
+                <span class="metric-k">Одиниця виміру для перевірки</span>
+                <span class="metric-v" id="sdUnit">т CO₂-екв. на 1 т соняшникової олії</span>
+              </div>
+              <div class="metric-line">
+                <span class="metric-k">Статус у первинній новині (№ 56)</span>
+                <span class="metric-v is-missing" id="sdStatus">Згадано описово; базовий сценарій відсутній</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- EU Regulation Reality Switcher -->
+        <div class="reg-block">
+          <div class="reg-head">
+            <h3>Перевірка європейської нормативної рамки</h3>
+            <div class="reg-tabs" role="tablist" aria-label="Акти регуляції ЄС" id="regTabs">
+              <div class="reg-indicator" id="regIndicator"></div>
+              <button class="reg-tab" role="tab" aria-selected="true" data-reg="cbam">CBAM (Додаток I)</button>
+              <button class="reg-tab" role="tab" aria-selected="false" data-reg="esrs">ESRS 1</button>
+              <button class="reg-tab" role="tab" aria-selected="false" data-reg="d2026">Директива (ЄС) 2026/470</button>
+            </div>
+          </div>
+          <div class="reg-panel" id="regPanel" role="tabpanel" aria-live="polite">
+            <div class="reg-verdict" id="regVerdict">Не застосовується прямо до соняшникової олії</div>
+            <p class="reg-copy" id="regCopy">
+              Регламент (ЄС) 2023/956 (CBAM) охоплює лише вичерпний перелік товарів із додатка I (цемент, електроенергія, добрива, чавун і сталь, алюміній, водень). Соняшникова олія до цього переліку не входить, тому журналіст не має права пояснювати кліматичну премію «уникненням вуглецевого мита CBAM».
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: 7-CRITERION INTERACTIVE EVIDENCE CARD -->
+    <section class="editorial-sec" id="matrix">
+      <div class="wrap">
+        <div class="sec-header">
+          <h2>Публічна картка доказів за сімома критеріями</h2>
+          <p>
+            Фільтруйте критерії за статусом і розгортайте будь-який рядок, щоб побачити звірку тексту «Forbes Ukraine» із документальною вимогою операційної матриці (табл. 2.5, Додаток В).
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Фільтр критеріїв за статусом" id="filterBar">
+          <div class="filter-slider" id="filterSlider"></div>
+          <button class="filter-btn" aria-pressed="true" data-filter="all">Усі критерії (7)</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="gap">Потребує документа (4)</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="partial">Заявлено частково (2)</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="ok">Дотримано (1)</button>
+        </div>
+
+        <div class="evidence-list" id="evidenceList"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: EDITORIAL INQUIRY DOSSIER -->
+    <section class="editorial-sec" id="inquiries">
+      <div class="wrap">
+        <div class="sec-header">
+          <h2>Відкритий протокол запланованих запитів</h2>
+          <p>
+            Щоб перетворити одноджерельну новину на верифікований розбір, редакція готує три адресні письмові запити. Жодної відповіді не змодельовано — нижче подано готові тексти для надсилання.
+          </p>
+        </div>
+
+        <div class="inquiry-tabs" role="tablist" aria-label="Адресати редакційних запитів">
+          <button class="inq-tab" role="tab" aria-selected="true" data-inq="0">1. До «Кернела» (виробник)</button>
+          <button class="inq-tab" role="tab" aria-selected="false" data-inq="1">2. До покупця партії (умовний)</button>
+          <button class="inq-tab" role="tab" aria-selected="false" data-inq="2">3. До незалежного фахівця GHG</button>
+        </div>
+
+        <div class="letter-box" role="tabpanel" aria-live="polite">
+          <div class="letter-top">
+            <div class="letter-to" id="inqTo">Адресат: пресслужба та напрям сталого розвитку компанії «Кернел»</div>
+            <div class="letter-status">Статус: заплановано до надсилання</div>
+          </div>
+          <p class="letter-text" id="inqText"></p>
+          <div class="letter-footer">
+            <button class="btn-secondary" type="button" id="copyInqBtn">Скопіювати текст запиту</button>
+            <span class="copy-feedback" id="copyFeedback" role="status">Текст запиту скопійовано у буфер обміну</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: EMPIRICAL CORPUS CONTEXT & 10-CASE MATRIX -->
+    <section class="editorial-sec" id="corpus">
+      <div class="wrap">
+        <div class="sec-header">
+          <h2>Чому цей випуск потрібен: контекст робочої вибірки (n = 72)</h2>
+          <p>
+            Контент-аналіз 72 відкритих публікацій чотирьох українських онлайн-медіа за 2022–2026 рр. (інтракодувальна стабільність 97,2 %) засвідчив шестикратний розрив між наведенням цифр і їхньою перевіркою.
+          </p>
+        </div>
+
+        <div class="corpus-bars" id="corpusBars">
+          <div>
+            <div class="bar-item-top">
+              <span class="bar-label">Атрибутовані перевірювані дані</span>
+              <span class="bar-val">87,5 %</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill" style="width: 87.5%; background: #0B5CAD;"></div></div>
+            <p class="bar-sub">63 із 72 відкритих публікацій посилаються на документ або показник</p>
+          </div>
+          <div>
+            <div class="bar-item-top">
+              <span class="bar-label">Редакційний контроль або аналіз грінвошингу</span>
+              <span class="bar-val">13,9 %</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill" style="width: 13.9%; background: #0E6B47; transition-delay: 90ms;"></div></div>
+            <p class="bar-sub">Лише 10 із 72 текстів (6 зовнішніх колонок і 4 новини за звітами відомств)</p>
+          </div>
+          <div>
+            <div class="bar-item-top">
+              <span class="bar-label">Власна редакційна аналітика</span>
+              <span class="bar-val">4,2 %</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill" style="width: 4.2%; background: #0D1117; transition-delay: 180ms;"></div></div>
+            <p class="bar-sub">Три тексти на всю вибірку (Додаток Б, № 16, 20, 47); 55,6 % — новини</p>
+          </div>
+          <div>
+            <div class="bar-item-top">
+              <span class="bar-label">Контроль заяв у соціальному компоненті (S)</span>
+              <span class="bar-val">0,0 %</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill" style="width: 1.5%; background: #B42318; transition-delay: 270ms;"></div></div>
+            <p class="bar-sub">0 із 22 соціальних публікацій при концентрації всіх 4 рекламних текстів у S</p>
+          </div>
+        </div>
+
+        <h3 style="font-family: var(--font-serif); font-size: 22px; margin: 0 0 14px;">Апробація семи критеріїв на десяти кейсах дослідження (Табл. 2.6)</h3>
+        <div class="outlet-pills" role="group" aria-label="Фільтр кейсів за редакцією" id="outletPills">
+          <button class="outlet-btn" aria-pressed="true" data-outlet="all">Усі кейси (10)</button>
+          <button class="outlet-btn" aria-pressed="false" data-outlet="ep">Економічна правда (2)</button>
+          <button class="outlet-btn" aria-pressed="false" data-outlet="mind">Mind.ua (2)</button>
+          <button class="outlet-btn" aria-pressed="false" data-outlet="forbes">Forbes Ukraine (3)</button>
+          <button class="outlet-btn" aria-pressed="false" data-outlet="itv">ITV / ІА «АйТіВі» (3)</button>
+        </div>
+
+        <div class="table-scroll">
+          <table class="cases-tbl">
+            <thead>
+              <tr>
+                <th class="num-c">№</th>
+                <th>Редакція і кейс</th>
+                <th class="num-c">1. Джер.</th>
+                <th class="num-c">2. База</th>
+                <th class="num-c">3. Межі</th>
+                <th class="num-c">4. Факт</th>
+                <th class="num-c">5. Вериф.</th>
+                <th class="num-c">6. Сутт.</th>
+                <th class="num-c">7. Марк.</th>
+              </tr>
+            </thead>
+            <tbody id="casesBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: READER FEEDBACK -->
+    <section class="editorial-sec" id="feedback">
+      <div class="wrap feedback-grid">
+        <div>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(1.6rem, 2.5vw, 2.1rem); line-height: 1.2; margin: 0 0 14px;">Запропонувати ESG-заяву для наступного розбору</h2>
+          <p style="color: var(--ink-secondary); margin: 0 0 18px;">
+            Форма реалізує принцип двосторонньої комунікації медіапроєкту (показник Б3 методики оцінювання, табл. 3.3): читачі, представники громад і фахівці можуть передати посилання на публічну заяву бізнесу чи органу влади для перевірки за сімома критеріями.
+          </p>
+          <p style="font-size: 13.5px; color: var(--ink-muted); margin: 0;">
+            У пілотній вебверсії звернення фіксується локально у браузері без передавання на сторонній сервер, що дозволяє продемонструвати сценарій роботи без збирання персональних даних.
+          </p>
+        </div>
+
+        <form class="feedback-form" id="feedbackForm" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="fName">Ім’я або організація</label>
+              <input id="fName" name="name" type="text" required placeholder="Наприклад, мешканець Ірпеня">
+            </div>
+            <div class="field">
+              <label for="fSegment">Сегмент аудиторії</label>
+              <select id="fSegment" name="segment">
+                <option value="business">Малий і середній бізнес / експортер</option>
+                <option value="esg">Фахівець зі сталого розвитку / PR</option>
+                <option value="community">Громада Київщини / мешканець</option>
+                <option value="media">Журналіст / дослідник / студент</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fUrl">Посилання на публікацію або заяву (необов’язково)</label>
+            <input id="fUrl" name="url" type="url" placeholder="https://...">
+          </div>
+          <div class="field">
+            <label for="fNote">Яке твердження потребує перевірки за документами?</label>
+            <textarea id="fNote" name="note" rows="3" required placeholder="Вкажіть цифру, обіцянку економії, тендер або екологічну заяву..."></textarea>
+          </div>
+          <div>
+            <button class="btn-primary" type="submit">Зафіксувати звернення для перевірки</button>
+          </div>
+          <div class="form-notice" id="formNotice" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap colophon-inner">
+      <div>Авторський прикладний медіапроєкт «ESG-трансформація українського бізнесу» — О. О. Борисенко (гр. ЖМЗ-25-1)</div>
+      <div>Державний податковий університет, Ірпінь, 2026 — Спеціальність С7 «Журналістика»</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Progressive enhancement for hero entrance (CSS keyframes animate SVG dial safely)
+      document.documentElement.classList.add('js-animate');
+      const heroEls = document.querySelectorAll('.hero-enter');
+      requestAnimationFrame(() => {
+        heroEls.forEach((el, idx) => {
+          el.style.transitionDelay = (idx * 65) + 'ms';
+          el.classList.add('is-visible');
+        });
+      });
+      // Wire verdict mini tiles to open the clicked criterion directly
+      document.querySelectorAll('.v-tile').forEach((tile, idx) => {
+        tile.addEventListener('click', () => {
+          const items = document.querySelectorAll('.ev-item');
+          items.forEach((el, j) => {
+            el.classList.remove('is-hidden');
+            const open = j === idx;
+            el.dataset.open = String(open);
+            el.querySelector('.ev-trigger').setAttribute('aria-expanded', String(open));
+          });
+        });
+      });
+
+      // 2. GPU scroll reading progress + active nav section
+      const progressEl = document.getElementById('readProgress');
+      const navLinks = Array.from(document.querySelectorAll('.nav-links a'));
+      const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+      let ticking = false;
+      function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          const max = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+          progressEl.style.transform = `scaleX(${pct})`;
+          const y = window.scrollY + 120;
+          let activeId = '';
+          for (const sec of sections) {
+            if (sec.offsetTop <= y) activeId = '#' + sec.id;
+          }
+          navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === activeId));
+          ticking = false;
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // 3. Interactive Scope 1-3 Supply Chain (Focal motion moment)
+      const stages = [
+        {
+          title: 'Вирощування соняшнику: добрива, паливо та ґрунтовий вуглець',
+          desc: 'В аграрному секторі найбільша частка вуглецевого сліду формується ще до потрапляння насіння на завод — через азотні добрива, обробіток ґрунту й дизельне паливо. Новина згадує відстеження від поля, але не уточнює, чи охоплено розрахунком лише власні землі чи також зовнішніх фермерів.',
+          q: 'Який базовий рік і питомий показник (т CO₂-екв. / т насіння) взято за точку відліку та яка частка сировини в цій партії мала первинні вимірювання, а не середні коефіцієнти?',
+          scope: 'Scope 3 (придбана сировина) / Scope 1 (власний зембанк)',
+          unit: 'т CO₂-екв. на 1 т соняшникової олії',
+          status: 'Згадано описово; базовий сценарій відсутній'
+        },
+        {
+          title: 'Логістика та елеваторне зберігання: сушіння й перевезення',
+          desc: 'Сушіння насіння та авто- чи залізничне транспортування формують окремий масив викидів, що суттєво коливається залежно від вологості врожаю та джерела палива. Без розкриття меж транспортування неможливо зіставити дві партії між собою.',
+          q: 'Чи включено до розрахунку викиди на сушіння зерна на елеваторах та плече доставки до порту або кордону ЄС?',
+          scope: 'Scope 1 (власний транспорт) + Scope 3 (підрядники)',
+          unit: 'кг CO₂-екв. на т·км перевезення та сушіння',
+          status: 'Етап названо у переліку; розрахунків немає'
+        },
+        {
+          title: 'Олійноекстракційний завод: енергія переробки та парова генерація',
+          desc: 'У тексті «Forbes Ukraine» наголошено на використанні відновлюваної електроенергії під час переробки. Проте зниження у межах Scope 1 і 2 не дорівнює загальному зниженню сліду готової олії, якщо більшість викидів лишається в агровиробництві (Scope 3).',
+          q: 'Яку частку загального вуглецевого сліду тонни олії становлять саме викиди заводу (Scope 1 + 2) і яким документом засвідчено походження «зеленої» електроенергії?',
+          scope: 'Scope 1 (пряме спалювання) + Scope 2 (електроенергія)',
+          unit: 'кВт·год відновлюваної енергії / т олії',
+          status: 'Заявлено використання ВДЕ без часток і сертифікатів'
+        },
+        {
+          title: 'Експорт і звітність покупця: ризик подвійного обліку',
+          desc: 'Якщо покупець звітує в ЄС за ESRS 1, скорочення викидів постачальника потрапляє до його Scope 3. Критичний ризик грінвошингу виникає тоді, коли те саме скорочення одночасно зараховують у кліматичну премію за олію і продають окремо як вуглецевий кредит.',
+          q: 'Хто саме виступив покупцем партії, в якій юрисдикції він звітує та чи гарантовано відсутність подвійного зарахування скорочень у реєстрі вуглецевих кредитів?',
+          scope: 'Scope 3 покупця (категорія 1 — придбані товари)',
+          unit: 'Договірна премія (дол. / т) + реєстр без подвійного обліку',
+          status: 'Покупця, юрисдикцію і суму премії не розкрито'
+        }
+      ];
+
+      const stageBtns = document.querySelectorAll('.stage-btn');
+      const stageDetail = document.getElementById('stageDetail');
+      stageBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.dataset.stage);
+          stageBtns.forEach(b => b.setAttribute('aria-selected', String(b === btn)));
+          stageDetail.classList.add('is-switching');
+          setTimeout(() => {
+            const s = stages[idx];
+            document.getElementById('sdTitle').textContent = s.title;
+            document.getElementById('sdDesc').textContent = s.desc;
+            document.getElementById('sdQuestion').textContent = s.q;
+            document.getElementById('sdScope').textContent = s.scope;
+            document.getElementById('sdUnit').textContent = s.unit;
+            document.getElementById('sdStatus').textContent = s.status;
+            stageDetail.classList.remove('is-switching');
+          }, 150);
+        });
+      });
+
+      // 4. EU Regulatory Switcher with sliding indicator
+      const regData = {
+        cbam: {
+          verdict: 'Не застосовується прямо до соняшникової олії',
+          copy: 'Регламент (ЄС) 2023/956 (CBAM) охоплює лише вичерпний перелік товарів із додатка I (цемент, електроенергія, добрива, чавун і сталь, алюміній, водень). Соняшникова олія до цього переліку не входить, тому журналіст не має права пояснювати кліматичну премію «уникненням вуглецевого мита CBAM».'
+        },
+        esrs: {
+          verdict: 'Умовна релевантність через Scope 3 покупця',
+          copy: 'Стандарт ESRS 1 (Регламент (ЄС) 2023/2772) закріплює подвійну суттєвість. Для угоди «Кернела» він має значення лише за умови, що нерозкритий покупець є європейською компанією, яка звітує про викиди у своєму ланцюгу постачання (Scope 3).'
+        },
+        d2026: {
+          verdict: 'Оновлені пороги ЄС (24.02.2026): > 450 млн євро та > 1 000 працівників',
+          copy: 'Директива (ЄС) 2026/470, оприлюднена 26.02.2026, суттєво підвищила пороги обов’язкової індивідуальної звітності у ст. 19a Директиви 2013/34/ЄС. Редакція зобов’язана звіряти актуальні пороги на дату публікації, а не переписувати застарілі цифри 2023–2024 рр.'
+        }
+      };
+      const regTabsWrap = document.getElementById('regTabs');
+      const regInd = document.getElementById('regIndicator');
+      const regBtns = regTabsWrap.querySelectorAll('.reg-tab');
+      const regPanel = document.getElementById('regPanel');
+
+      function positionRegIndicator(activeBtn) {
+        const pr = regTabsWrap.getBoundingClientRect();
+        const br = activeBtn.getBoundingClientRect();
+        regInd.style.width = br.width + 'px';
+        regInd.style.transform = `translateX(${br.left - pr.left}px)`;
+      }
+      positionRegIndicator(regBtns[0]);
+      window.addEventListener('resize', () => {
+        const cur = regTabsWrap.querySelector('[aria-selected="true"]');
+        if (cur) positionRegIndicator(cur);
+      });
+      regBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          regBtns.forEach(b => b.setAttribute('aria-selected', String(b === btn)));
+          positionRegIndicator(btn);
+          regPanel.classList.add('is-switching');
+          setTimeout(() => {
+            const d = regData[btn.dataset.reg];
+            document.getElementById('regVerdict').textContent = d.verdict;
+            document.getElementById('regCopy').textContent = d.copy;
+            regPanel.classList.remove('is-switching');
+          }, 130);
+        });
+      });
+
+      // 5. Seven-Criterion Interactive Evidence Matrix
+      const criteria = [
+        {
+          n: '01', crit: 'Незалежність джерел', status: 'gap', statusText: 'Потребує документа',
+          short: 'Пресреліз і коментар менеджерки однієї компанії',
+          inNews: 'Текст спирається виключно на повідомлення «Кернела» та пряму мову його керівниці напряму сталого розвитку М. Трофімової. Жодного зовнішнього коментатора немає.',
+          needed: 'Позиція покупця партії або незалежного аудитора викидів; у разі відмови — публічна фіксація дати запиту і статусу відповіді.'
+        },
+        {
+          n: '02', crit: 'Базовий сценарій та одиниця виміру', status: 'gap', statusText: 'Потребує документа',
+          short: 'Орієнтир ціни CO₂ без фактичної суми й базового року',
+          inNews: 'Наведено загальний орієнтир ціни за тонну CO₂-еквіваленту, але не зазначено фактичної суми премії, обсягу партії та вихідного рівня викидів на тонну олії.',
+          needed: 'Зіставні цифри «до» і «після» у т CO₂-екв./т олії з базовим роком розрахунку та часткою кліматичної премії у ціні контракту.'
+        },
+        {
+          n: '03', crit: 'Межі охоплення (Scope 1–3)', status: 'partial', statusText: 'Заявлено частково',
+          short: 'Описано ланцюг від поля до заводу без розбивки Scope',
+          inNews: 'Новина описує простежуваність від поля через елеватор до заводу, але не розмежовує прямі викиди (Scope 1), енергетичні (Scope 2) та ланцюг постачання (Scope 3).',
+          needed: 'Публічна розбивка за GHG Protocol та чітке застереження, що результат стосується однієї пілотної партії, а не всього експорту компанії.'
+        },
+        {
+          n: '04', crit: 'Прогноз і факт', status: 'partial', statusText: 'Заявлено частково',
+          short: 'Заголовок «вперше у світі» без незалежного підтвердження',
+          inNews: 'Факт самої комерційної угоди подано в минулому часі, але заголовочна формула «вперше у світі» відтворює оцінну заяву компанії як доконаний факт.',
+          needed: 'Атрибуція тези «вперше у світі» безпосередньо виробнику вже в заголовку й ліді, відокремлення факту угоди від маркетингового суперлатива.'
+        },
+        {
+          n: '05', crit: 'Зовнішня перевірка (верифікація)', status: 'gap', statusText: 'Потребує документа',
+          short: 'Верифікатора, дату аудиту і стандарт не названо',
+          inNews: 'У новині не зазначено, яка незалежна організація засвідчила зниження вуглецевого сліду, за якою методикою і чи перевірявся саме цей обсяг олії.',
+          needed: 'Назва акредитованого верифікатора, дата сертифіката й підтвердження відсутності подвійного обліку зі згаданим проєктом вуглецевих кредитів.'
+        },
+        {
+          n: '06', crit: 'Вибірковість і суттєвість', status: 'gap', statusText: 'Потребує документа',
+          short: 'Акцент на одній пілотній партії без контексту компанії',
+          inNews: 'Фокус зосереджено лише на репутаційно вигідній події та згадці про проєкт вуглецевих кредитів наприкінці без даних про загальний вуглецевий профіль агрохолдингу.',
+          needed: 'Контекст частки низьковуглецевої продукції у загальних обсягах виробництва та огляд суттєвих екологічних ризиків за рамкою GRI / ESRS.'
+        },
+        {
+          n: '07', crit: 'Маркування і конфлікт інтересів', status: 'ok', statusText: 'Дотримано в медіа',
+          short: 'Редакційна новина без прихованого комерційного формату',
+          inNews: 'Матеріал опубліковано у відкритому редакційному розділі «Forbes Ukraine» за підписом штатного автора Ю. Тарасовського, без ознак рекламної чи партнерської інтеграції.',
+          needed: 'Формат витримано коректно; для повного редакційного стандарту достатньо доповнити новину прозорою карткою запитів.'
+        }
+      ];
+
+      const evList = document.getElementById('evidenceList');
+      criteria.forEach((c, idx) => {
+        const item = document.createElement('div');
+        item.className = 'ev-item';
+        item.dataset.status = c.status;
+        item.dataset.open = idx === 0 ? 'true' : 'false';
+        item.innerHTML = `
+          <button class="ev-trigger" type="button" aria-expanded="${idx === 0}">
+            <span class="ev-num">${c.n}</span>
+            <span class="ev-crit">${c.crit}</span>
+            <span class="ev-short">${c.short}</span>
+            <span class="ev-status st-${c.status}"><span class="dot dot-${c.status}"></span>${c.statusText}</span>
+            <svg class="ev-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="ev-body-wrap">
+            <div class="ev-body-inner">
+              <div class="ev-body">
+                <div><h4>Що є в первинній публікації (№ 56)</h4><p>${c.inNews}</p></div>
+                <div><h4>Який документ потрібен редакції</h4><p>${c.needed}</p></div>
+              </div>
+            </div>
+          </div>`;
+        item.querySelector('.ev-trigger').addEventListener('click', () => {
+          const isOpen = item.dataset.open === 'true';
+          item.dataset.open = String(!isOpen);
+          item.querySelector('.ev-trigger').setAttribute('aria-expanded', String(!isOpen));
+        });
+        evList.appendChild(item);
+      });
+
+      const filterBar = document.getElementById('filterBar');
+      const filterSlider = document.getElementById('filterSlider');
+      const filterBtns = filterBar.querySelectorAll('.filter-btn');
+      function posFilter(btn) {
+        const pr = filterBar.getBoundingClientRect();
+        const br = btn.getBoundingClientRect();
+        filterSlider.style.width = br.width + 'px';
+        filterSlider.style.transform = `translateX(${br.left - pr.left}px)`;
+      }
+      posFilter(filterBtns[0]);
+      window.addEventListener('resize', () => {
+        const cur = filterBar.querySelector('[aria-pressed="true"]');
+        if (cur) posFilter(cur);
+      });
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+          posFilter(btn);
+          const f = btn.dataset.filter;
+          evList.querySelectorAll('.ev-item').forEach(el => {
+            el.classList.toggle('is-hidden', f !== 'all' && el.dataset.status !== f);
+          });
+        });
+      });
+
+      // 6. Editorial Inquiries Tabs & Copy
+      const inquiries = [
+        {
+          to: 'Адресат: пресслужба та напрям сталого розвитку компанії «Кернел»',
+          text: `Шановна пані Марто та командо сталого розвитку «Кернел»!\n\nУ межах верифікаційного розбору новини від 02.09.2026 про продаж партії низьковуглецевої соняшникової олії просимо надати уточнення за чотирма пунктами:\n1) Який базовий рік, методику та питомий показник (т CO₂-екв. / т олії) використано для порівняння і які категорії Scope 1–3 охоплено?\n2) Яка незалежна організація засвідчила розрахунок та коли видано підтверджувальний документ?\n3) Чи можливе розкриття частки цієї партії у річному експорті компанії та діапазону отриманої кліматичної премії?\n4) Як забезпечено відсутність подвійного обліку між цією угодою та згаданим у публікації проєктом вуглецевих кредитів?\n\nВідповідь або обґрунтована відмова будуть опубліковані дослівно в картці доказів.`
+        },
+        {
+          to: 'Адресат: компанія-покупець партії (умовний запит після розкриття контрагента)',
+          text: `Шановна командо закупівель та сталого розвитку!\n\nПросимо підтвердити факт придбання партії низьковуглецевої соняшникової олії українського походження з кліматичною премією та уточнити:\n1) У якій юрисдикції ваша компанія звітує про викиди ланцюга постачання (Scope 3) — чи застосовуєте ви стандарти ESRS 1 з урахуванням Директиви (ЄС) 2026/470?\n2) Який первинний документ верифікації ви отримали від постачальника для зарахування зниження викидів у власну нефінансову звітність?\n3) Чи перевірялася відсутність паралельного продажу вуглецевих сертифікатів за цим самим обсягом сировини?`
+        },
+        {
+          to: 'Адресат: незалежний сертифікований аудитор з обліку викидів (GHG Protocol)',
+          text: `Шановний експерте!\n\nДля підготовки фактологічного коментаря до розбору угоди на ринку низьковуглецевої соняшникової олії просимо роз’яснити:\n1) Яку частку вуглецевого сліду рослинної олії зазвичай становлять етапи вирощування (Scope 3) порівняно з переробкою на заводі (Scope 1–2)?\n2) Які мінімальні докази має вимагати економічний журналіст, коли виробник заявляє про «низьковуглецевий» продукт без публікації базового сценарію?\n3) У яких випадках одночасне згадування кліматичної премії за товар і вуглецевих кредитів створює ризик подвійного обліку?`
+        }
+      ];
+
+      const inqTabs = document.querySelectorAll('.inq-tab');
+      const inqTo = document.getElementById('inqTo');
+      const inqText = document.getElementById('inqText');
+      const copyFeedback = document.getElementById('copyFeedback');
+      let currentInq = 0;
+      function renderInq(i) {
+        currentInq = i;
+        inqTo.textContent = inquiries[i].to;
+        inqText.textContent = inquiries[i].text;
+        copyFeedback.classList.remove('is-shown');
+      }
+      renderInq(0);
+      inqTabs.forEach(btn => {
+        btn.addEventListener('click', () => {
+          inqTabs.forEach(b => b.setAttribute('aria-selected', String(b === btn)));
+          renderInq(Number(btn.dataset.inq));
+        });
+      });
+      document.getElementById('copyInqBtn').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(inquiries[currentInq].text);
+          copyFeedback.classList.add('is-shown');
+          setTimeout(() => copyFeedback.classList.remove('is-shown'), 2600);
+        } catch {
+          copyFeedback.textContent = 'Виділіть текст вручну для копіювання';
+          copyFeedback.classList.add('is-shown');
+        }
+      });
+
+      // 7. Scroll-triggered animated corpus bars (IntersectionObserver)
+      const barsEl = document.getElementById('corpusBars');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+          if (entries[0].isIntersecting) {
+            barsEl.classList.add('in-view');
+            io.disconnect();
+          }
+        }, { threshold: 0.2 });
+        io.observe(barsEl);
+      } else {
+        barsEl.classList.add('in-view');
+      }
+
+      // 8. 10-Case Approbation Matrix (exact mirror of Table 2.6)
+      const casesData = [
+        { id: 18, o: 'ep', label: '«Економічна правда» — ВЕС Карпати (Л. Циганок)', c: ['±','±','+','+','–','+','+'] },
+        { id: 5,  o: 'ep', label: '«Економічна правда» — Пекарня Good Bread', c: ['–','±','+','+','–','±','+'] },
+        { id: 20, o: 'mind', label: '«Mind.ua» — CBAM $300 млн (С. Долінчук)', c: ['+','±','+','±','±','±','+'] },
+        { id: 35, o: 'mind', label: '«Mind.ua» — Дослідження УВФ та robota.ua', c: ['±','+','+','+','±','+','+'] },
+        { id: 48, o: 'forbes', label: '«Forbes Ukraine» — Наглядова рада «Енергоатома»', c: ['+','+','+','+','±','+','+'] },
+        { id: 46, o: 'forbes', label: '«Forbes Ukraine» — Golden Standard / ESRS', c: ['–','±','±','±','±','+','+'] },
+        { id: 56, o: 'forbes', label: '«Forbes Ukraine» — «Кернел» (база пілоту № 1)', c: ['–','–','±','±','–','–','+'], pilot: true },
+        { id: 66, o: 'itv', label: '«ITV» — Ірпінь у програмі «Прозорі міста» (TIU)', c: ['±','+','+','+','+','+','+'] },
+        { id: 64, o: 'itv', label: '«ITV» — Тендери відбудови Київщини (БЕБ 105 млн грн)', c: ['±','±','+','±','±','+','+'] },
+        { id: 67, o: 'itv', label: '«ITV» — Гібридна СЕС Ірпінського ліцею № 1', c: ['±','–','±','±','–','–','+'] }
+      ];
+      function clsMark(m) {
+        return m === '+' ? 'mark-ok' : (m === '±' ? 'mark-part' : 'mark-gap');
+      }
+      const tbody = document.getElementById('casesBody');
+      casesData.forEach(row => {
+        const tr = document.createElement('tr');
+        tr.dataset.outlet = row.o;
+        if (row.pilot) tr.className = 'is-pilot';
+        tr.innerHTML = `<td class="num-c">№ ${row.id}</td><td>${row.label}</td>` +
+          row.c.map(m => `<td class="num-c ${clsMark(m)}">${m}</td>`).join('');
+        tbody.appendChild(tr);
+      });
+      const outletBtns = document.querySelectorAll('#outletPills .outlet-btn');
+      outletBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          outletBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+          const f = btn.dataset.outlet;
+          tbody.querySelectorAll('tr').forEach(tr => {
+            tr.classList.toggle('is-hidden', f !== 'all' && tr.dataset.outlet !== f);
+          });
+        });
+      });
+
+      // 9. Honest local feedback form handling
+      document.getElementById('feedbackForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const name = document.getElementById('fName').value.trim();
+        const note = document.getElementById('fNote').value.trim();
+        const notice = document.getElementById('formNotice');
+        if (!name || !note) {
+          notice.textContent = 'Заповніть ім’я та короткий опис заяви для перевірки.';
+          notice.style.background = '#FDECEB';
+          notice.style.color = '#B42318';
+          notice.classList.add('is-shown');
+          return;
+        }
+        notice.style.background = '';
+        notice.style.color = '';
+        notice.textContent = `Звернення від «${name}» зафіксовано в демонстраційному журналі пілоту (регламент відповіді за методикою Б3 — до 5 робочих днів).`;
+        notice.classList.add('is-shown');
+        e.target.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
