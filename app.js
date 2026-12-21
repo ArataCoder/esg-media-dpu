@@ -62,7 +62,6 @@ function initHub(casesData,criteria){
  all('article').forEach((x,i)=>x.hidden=a?x!==a:i!==0)
  all('.issues a').forEach((x,i)=>{if(!all('article')[i].hidden)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')})
  document.title=$('article:not([hidden]) h1').textContent+' — ESG-трансформація українського бізнесу'
- dispatchEvent(new Event('resize'))
  }
  if(id.startsWith('issue-')||!id)scrollTo({top:0,behavior:'instant'})
  else target?.scrollIntoView({behavior:'instant'})

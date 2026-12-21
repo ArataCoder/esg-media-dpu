@@ -577,11 +577,6 @@
       background: var(--band-surface);
       border: 1px solid var(--band-rule);
       padding: 32px;
-      transition: opacity 240ms var(--ease-out), transform 240ms var(--ease-out);
-    }
-    .stage-detail.is-switching {
-      opacity: 0.25;
-      transform: translateY(6px);
     }
     .stage-detail h3 {
       font-family: var(--font-serif);
@@ -689,9 +684,7 @@
       grid-template-columns: 220px minmax(0, 1fr);
       gap: 28px;
       align-items: start;
-      transition: opacity 200ms var(--ease-out);
     }
-    .reg-panel.is-switching { opacity: 0.35; }
     .reg-verdict {
       font-family: var(--font-mono);
       font-size: 13.5px;
@@ -1535,6 +1528,7 @@
         });
       }
       window.addEventListener('scroll', onScroll, { passive: true });
+      new ResizeObserver(onScroll).observe(document.body);
       onScroll();
 
       // 3. Interactive Scope 1-3 Supply Chain (Focal motion moment)
@@ -1575,21 +1569,25 @@
 
       const stageBtns = document.querySelectorAll('.stage-btn');
       const stageDetail = document.getElementById('stageDetail');
+      function revealPanel(panel) {
+        panel.getAnimations().forEach(animation => animation.cancel());
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          panel.animate([{ opacity: 0.65 }, { opacity: 1 }], { duration: 180, easing: 'ease-out' });
+        }
+      }
       stageBtns.forEach(btn => {
         btn.addEventListener('click', () => {
+          if (btn.getAttribute('aria-selected') === 'true') return;
           const idx = Number(btn.dataset.stage);
           stageBtns.forEach(b => b.setAttribute('aria-selected', String(b === btn)));
-          stageDetail.classList.add('is-switching');
-          setTimeout(() => {
-            const s = stages[idx];
-            document.getElementById('sdTitle').textContent = s.title;
-            document.getElementById('sdDesc').textContent = s.desc;
-            document.getElementById('sdQuestion').textContent = s.q;
-            document.getElementById('sdScope').textContent = s.scope;
-            document.getElementById('sdUnit').textContent = s.unit;
-            document.getElementById('sdStatus').textContent = s.status;
-            stageDetail.classList.remove('is-switching');
-          }, 150);
+          const s = stages[idx];
+          document.getElementById('sdTitle').textContent = s.title;
+          document.getElementById('sdDesc').textContent = s.desc;
+          document.getElementById('sdQuestion').textContent = s.q;
+          document.getElementById('sdScope').textContent = s.scope;
+          document.getElementById('sdUnit').textContent = s.unit;
+          document.getElementById('sdStatus').textContent = s.status;
+          revealPanel(stageDetail);
         });
       });
 
@@ -1613,28 +1611,32 @@
       const regBtns = regTabsWrap.querySelectorAll('.reg-tab');
       const regPanel = document.getElementById('regPanel');
 
-      function positionRegIndicator(activeBtn) {
-        const pr = regTabsWrap.getBoundingClientRect();
-        const br = activeBtn.getBoundingClientRect();
-        regInd.style.width = br.width + 'px';
-        regInd.style.transform = `translateX(${br.left - pr.left}px)`;
+      function trackIndicator(bar, indicator, buttons, attribute) {
+        function align() {
+          const btn = bar.querySelector(`[${attribute}="true"]`);
+          if (!btn || !btn.offsetWidth) return;
+          indicator.style.width = btn.offsetWidth + 'px';
+          indicator.style.height = btn.offsetHeight + 'px';
+          indicator.style.top = '0';
+          indicator.style.transform = `translate(${btn.offsetLeft}px, ${btn.offsetTop}px)`;
+        }
+        // Web fonts and hidden issues can change tab geometry without a window resize.
+        const observer = new ResizeObserver(align);
+        observer.observe(bar);
+        buttons.forEach(btn => observer.observe(btn));
+        align();
+        return align;
       }
-      positionRegIndicator(regBtns[0]);
-      window.addEventListener('resize', () => {
-        const cur = regTabsWrap.querySelector('[aria-selected="true"]');
-        if (cur) positionRegIndicator(cur);
-      });
+      const positionRegIndicator = trackIndicator(regTabsWrap, regInd, regBtns, 'aria-selected');
       regBtns.forEach(btn => {
         btn.addEventListener('click', () => {
+          if (btn.getAttribute('aria-selected') === 'true') return;
           regBtns.forEach(b => b.setAttribute('aria-selected', String(b === btn)));
-          positionRegIndicator(btn);
-          regPanel.classList.add('is-switching');
-          setTimeout(() => {
-            const d = regData[btn.dataset.reg];
-            document.getElementById('regVerdict').textContent = d.verdict;
-            document.getElementById('regCopy').textContent = d.copy;
-            regPanel.classList.remove('is-switching');
-          }, 130);
+          positionRegIndicator();
+          const d = regData[btn.dataset.reg];
+          document.getElementById('regVerdict').textContent = d.verdict;
+          document.getElementById('regCopy').textContent = d.copy;
+          revealPanel(regPanel);
         });
       });
 
@@ -1717,21 +1719,11 @@
       const filterBar = document.getElementById('filterBar');
       const filterSlider = document.getElementById('filterSlider');
       const filterBtns = filterBar.querySelectorAll('.filter-btn');
-      function posFilter(btn) {
-        const pr = filterBar.getBoundingClientRect();
-        const br = btn.getBoundingClientRect();
-        filterSlider.style.width = br.width + 'px';
-        filterSlider.style.transform = `translateX(${br.left - pr.left}px)`;
-      }
-      posFilter(filterBtns[0]);
-      window.addEventListener('resize', () => {
-        const cur = filterBar.querySelector('[aria-pressed="true"]');
-        if (cur) posFilter(cur);
-      });
+      const posFilter = trackIndicator(filterBar, filterSlider, filterBtns, 'aria-pressed');
       filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
           filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-          posFilter(btn);
+          posFilter();
           const f = btn.dataset.filter;
           evList.querySelectorAll('.ev-item').forEach(el => {
             el.classList.toggle('is-hidden', f !== 'all' && el.dataset.status !== f);
